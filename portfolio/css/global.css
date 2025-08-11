@@ -1,0 +1,22 @@
+*::after,
+*::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+:root
+{
+    /* Understanding the naming of var */
+    --bg-color-primary: #f1f1f1;
+    --bg-color-secondary:rgba(235,235,235,0.5);
+    --text-primary:#111;
+    --text-secondary:#333;
+    --color-white: #f2f2f2;
+    --cta-primary:#0ab635;
+    --box-color:#e4e4e4;
+    --highlight:#47b147;
+    /* Understanding boxshadow */
+    --box-shadow: 2px 2px 2px rgba(105, 105, 105, 0.3),
+    2px 2px 2px rgba(105, 105, 105, 0.3);
+
+}
